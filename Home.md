@@ -6,21 +6,14 @@
 
 ## Introduction
 
-Bepass is a DPI bypassing tool and Socks over Cloudflare Worker Proxy. It allows you to bypass Iran's DPI system and deploy a free and fast VLESS-like proxy on Cloudflare Workers.
+Bepass is a revolutionary tool designed to tackle Iran's DPI (Deep Packet Inspection) system. It serves as both a DPI bypassing tool and a Socks proxy over Cloudflare Workers, providing users with powerful capabilities to navigate the digital landscape.
 
-## Sections
+### Bypassing DPI with Ease
 
-1. [Features](#features)
-2. [Build (CLI)](#build-cli)
-3. [Build (GUI) (WIP)](#build-gui-wip)
-4. [Deployment (CLI)](#deployment-cli)
-5. [Usage](#usage)
-6. [Roadmap](#roadmap)
-7. [License](#license)
+Iran's DPI system is notorious for restricting internet access and censoring content. Bepass leverages a tls client hello splitting attack to effectively bypass this system. While it's a powerful tool, it may not work if the target machine's IP is already blocked. Nevertheless, Bepass has proven to be a valuable asset for those seeking unrestricted access.
 
-## Features
+### Fast and Free Cloudflare Proxy
 
-- Supports all of Iran's network carriers with some tweaks in TLS hello packet length.
-- DOH support
-- SDNS support
-- Cross-platform
+Beyond its DPI bypassing capabilities, Bepass empowers you to deploy a VLESS-like proxy on Cloudflare Workers. The process is straightforward: simply copy the [`worker.js`](link-to-worker-js) file to your Cloudflare Worker and configure it according to your preferences. Bepass takes care of the rest, providing you with a fast and free proxy service.
+
+For detailed instructions on setting up the Cloudflare proxy with `worker.js`, please visit our [Worker Configuration Guide](link-to-worker-configuration-guide) wiki page.
