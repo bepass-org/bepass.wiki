@@ -14,6 +14,6 @@ Iran's DPI system is notorious for restricting internet access and censoring con
 
 ### Fast and Free Cloudflare Proxy
 
-Beyond its DPI bypassing capabilities, Bepass empowers you to deploy a VLESS-like proxy on Cloudflare Workers. The process is straightforward: simply copy the [`worker.js`](link-to-worker-js) file to your Cloudflare Worker and configure it according to your preferences. Bepass takes care of the rest, providing you with a fast and free proxy service.
+Beyond its DPI bypassing capabilities, Bepass empowers you to deploy a VLESS-like proxy on Cloudflare Workers. The process is straightforward: simply copy the [`worker.js`](https://github.com/bepass-org/bepass-worker/blob/main/dist/worker.js) file to your Cloudflare Worker and configure it according to your preferences. Bepass takes care of the rest, providing you with a fast and free proxy service.
 
-For detailed instructions on setting up the Cloudflare proxy with `worker.js`, please visit our [Worker Configuration Guide](link-to-worker-configuration-guide) wiki page.
+For detailed instructions on setting up the Cloudflare proxy with `worker.js`, please visit our [Worker Repo](https://github.com/bepass-org/bepass-worker) page.
